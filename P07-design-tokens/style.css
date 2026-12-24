@@ -1,0 +1,71 @@
+
+/* Design Tokens */
+:root {
+    --primary-color: #2563eb;
+    --background-color: #f4f6f9;
+    --text-color: #333333;
+    --heading-color: #1e293b;
+    --font-family: Arial, sans-serif;
+    --spacing: 20px;
+}
+
+/* General Styling */
+body {
+    font-family: var(--font-family);
+    background-color: var(--background-color);
+    color: var(--text-color);
+    margin: 0;
+}
+
+/* Header */
+header {
+    background-color: var(--primary-color);
+    color: white;
+    text-align: center;
+    padding: var(--spacing);
+}
+
+/* Main Content */
+main {
+    padding: var(--spacing);
+}
+
+section {
+    background-color: white;
+    margin-bottom: var(--spacing);
+    padding: var(--spacing);
+    border-radius: 8px;
+}
+
+/* Typography */
+h1, h2 {
+    color: var(--heading-color);
+}
+
+header h1 {
+    color: white;
+    font-size: 32px;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Button */
+button {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+/* Footer */
+footer {
+    background-color: var(--heading-color);
+    color: white;
+    text-align: center;
+    padding: 10px;
+}

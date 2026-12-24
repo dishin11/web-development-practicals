@@ -1,0 +1,108 @@
+
+/* General Styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+}
+
+/* Header using Flexbox */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #222;
+    color: white;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.header nav {
+    display: flex;
+    gap: 25px;
+}
+
+.header a {
+    color: white;
+    text-decoration: none;
+}
+
+.contact-button {
+    background-color: #2563eb;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+/* Main Content */
+.intro {
+    text-align: center;
+    padding: 70px 20px;
+    background-color: #2563eb;
+    color: white;
+}
+
+.about, .projects {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* Project Cards */
+.project-list {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.project-card {
+    background-color: white;
+    padding: 30px;
+    width: 200px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    flex-grow: 1;
+}
+
+/* Footer using Flexbox */
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #222;
+    color: white;
+    padding: 20px 40px;
+}
+
+.footer div {
+    display: flex;
+    gap: 20px;
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 600px) {
+    .header {
+        flex-direction: column;
+    }
+
+    .header nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer {
+        flex-direction: column;
+        gap: 15px;
+    }
+}

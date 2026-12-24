@@ -1,0 +1,82 @@
+
+/* General Styling */
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background-color: #f5f5f5;
+    color: #222;
+}
+
+/* Newspaper Header */
+.newspaper-header {
+    text-align: center;
+    background-color: #222;
+    color: white;
+    padding: 25px;
+}
+
+.newspaper-header h1 {
+    font-size: 36px;
+    margin: 0;
+}
+
+/* Navigation */
+.navbar {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    background-color: #ddd;
+    padding: 15px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #222;
+    font-weight: bold;
+}
+
+/* Three-Column Grid */
+.news-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 20px;
+    padding: 30px;
+}
+
+/* News Articles */
+.news-grid article {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+}
+
+.main-news {
+    grid-column: span 2;
+}
+
+.news-grid h2 {
+    color: #333;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background-color: #222;
+    color: white;
+    padding: 15px;
+}
+
+/* Responsive Layout */
+@media (max-width: 700px) {
+    .news-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .main-news {
+        grid-column: span 1;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+}
